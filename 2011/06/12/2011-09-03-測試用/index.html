@@ -112,7 +112,7 @@
     <div class="toc-toggle">
       <i id="toc-b-icon" class="iconfont icon-liebiao-01" onclick="toggleShow()"></i>
     </div>
-    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">Hello, {props.name}</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">1.1.</span> <span class="toc-text">江雪 【柳宗元】</span></a></li></ol></li></ol>
+    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">Hello, {props.name}</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">1.1.</span> <span class="toc-text">江雪 【柳宗元】</span></a></li><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">1.2.</span> <span class="toc-text">HOVER OVER LINE BREAK</span></a></li></ol></li></ol>
   </div>
   
   <script>
@@ -195,7 +195,7 @@ function HelloCodeTitle(props) &#123;
     <div class="col-xs-12 col-sm-6 col-sm-offset-3">
       <div class="new-message-box" style="margin: 15px 0; padding-left: 20px; margin-bottom: 25px !important;">
                     <div class="new-message-box-info" style="background: #eeeeee; padding: 3px; margin: 10px 0;">
-                        <div class="info-tab tip-icon-info" title="error" style="width: 40px; height: 40px; display: inline-block; position: relative; top: 8px; float: left; margin-left: -23px; background: #03A9F4;"><i>👉</i></div>
+                        <div class="info-tab tip-icon-info" title="error" style="width: 30px; height: 30px; display: inline-block; position: relative; top: 8px; float: left; margin-left: -23px; background: #03A9F4;"><i>🔈</i></div>
                         <div class="tip-box-info" style="padding: 12px 8px 3px 26px; color: #01579B;">
                             <!--<p><strong>Tip:</strong> If you want to enable the fading transition effect while closing the alert boxes, apply the classes <code>.fade</code> and <code>.in</code> to them along with the contextual class.</p>-->
                             <p style="font-size: 1.15em; font-weight: 600;">Ha ocurrido un problema por favor intente nuevamente</p>
@@ -211,22 +211,72 @@ function HelloCodeTitle(props) &#123;
 
 
 <hr>
-<figure>
-  <pre role="img" aria-label="ASCII COW">
-      ___________________________
-  &lt; I'm an expert in my field. &gt;
-      ---------------------------
-          \   ^__^
-           \  (oo)\_______
-              (__)\       )\/\
-                  ||----w |
-                  ||     ||
-  </pre>
-  <figcaption id="cow-caption">
-    A cow saying, "I'm an expert in my field." The cow is illustrated using
-    preformatted text characters.
-  </figcaption>
-</figure>
+<div class="container" style="box-sizing: border-box; font-family: 'Open Sans', sans-serif; color: #fff; display: flex; flex-direction: column; align-items: center; background: #424242; height: 100%; margin: 20px; padding: 20px; outline: 1px dashed #98abb9; outline-offset: -5px; box-shadow: 0 1px 1px rgba(0, 0, 0, .3), 0 2px 2px rgba(0, 0, 0, .2), 0 4px 4px rgba(0, 0, 0, .1), 0 0 8px rgba(0, 0, 0, .1);">
+  <div class="post" style="box-sizing: border-box; font-family: 'Open Sans', sans-serif; color: #fff; display: flex; flex-direction: column; align-items: center; margin-bottom: 50px;">
+    <h2 style="box-sizing: border-box; font-family: 'Open Sans', sans-serif; color: #fff;">HOVER OVER LINE BREAK</h2>
+    <p style="box-sizing: border-box; font-family: 'Open Sans', sans-serif; color: #fff;">This can be used instead of line break. It's fun and looks similar to gmail loading bar.</p>
+  </div>
+
+
+  <div class="box" style="box-sizing: border-box; font-family: 'Open Sans', sans-serif; color: #fff; display: flex; width: 100%; height: 8px; margin: 5px 0px 60px 0px;">
+    <div class="box-sm red" style="box-sizing: border-box; font-family: 'Open Sans', sans-serif; color: #fff; height: 8px; margin: 0; flex-grow: 1; transition: all .8s ease-in-out; cursor: pointer; background-color: #FF5852;"></div>
+    <div class="box-sm orange" style="box-sizing: border-box; font-family: 'Open Sans', sans-serif; color: #fff; height: 8px; margin: 0; flex-grow: 1; transition: all .8s ease-in-out; cursor: pointer; background-color: #FF9000;"></div>
+    <div class="box-sm yellow " style="box-sizing: border-box; font-family: 'Open Sans', sans-serif; color: #fff; height: 8px; margin: 0; flex-grow: 1; transition: all .8s ease-in-out; cursor: pointer; background-color: #FFD300;"></div>
+    <div class="box-sm green " style="box-sizing: border-box; font-family: 'Open Sans', sans-serif; color: #fff; height: 8px; margin: 0; flex-grow: 1; transition: all .8s ease-in-out; cursor: pointer; background-color: #3DCD49;"></div>
+    <div class="box-sm blue " style="box-sizing: border-box; font-family: 'Open Sans', sans-serif; color: #fff; height: 8px; margin: 0; flex-grow: 1; transition: all .8s ease-in-out; cursor: pointer; background-color: #0089D7;"></div>
+    <div class="box-sm purple" style="box-sizing: border-box; font-family: 'Open Sans', sans-serif; color: #fff; height: 8px; margin: 0; flex-grow: 1; transition: all .8s ease-in-out; cursor: pointer; background-color: #9E44C4;"></div>
+  </div>
+</div>
+
+<hr>
+<table style="padding: 0; box-sizing: border-box; text-align: left; line-height: 40px; border-collapse: separate; border-spacing: 0; border: 2px solid #ed1c40; width: 500px; margin: 50px auto; border-radius: .25rem;">
+  <thead style="margin: 0; padding: 0; box-sizing: border-box;">
+    <tr style="margin: 0; padding: 0; box-sizing: border-box; background: #ed1c40; color: #fff; border: none;">
+      <th colspan="3" style="margin: 0; box-sizing: border-box; font-weight: 500; padding: 0 15px 0 20px;">Atividades do projeto</th>
+    </tr>
+    <tr style="margin: 0; padding: 0; box-sizing: border-box;">
+      <th style="margin: 0; box-sizing: border-box; font-weight: 500; padding: 0 15px 0 20px; border-bottom: 3px solid #ddd;">#</th>
+      <th colspan="2" style="margin: 0; padding: 0; box-sizing: border-box; font-weight: 500; border-bottom: 3px solid #ddd;">Atividade</th>
+    </tr>
+  </thead>
+  <tbody style="margin: 0; padding: 0; box-sizing: border-box;">
+    <tr style="margin: 0; padding: 0; box-sizing: border-box;">
+      <td style="margin: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; padding: 0 15px 0 20px;">1</td>
+      <td style="margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd;">Atualizar página da equipe</td>
+      <td style="margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; text-align: right; padding-right: 10px;">
+       
+<pre><code>  &lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr style=&quot;margin: 0; padding: 0; box-sizing: border-box;&quot;&gt;
+  &lt;td style=&quot;margin: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; padding: 0 15px 0 20px;&quot;&gt;2&lt;/td&gt;
+  &lt;td style=&quot;margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd;&quot;&gt;Design da nova marca&lt;/td&gt;
+  &lt;td style=&quot;margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; text-align: right; padding-right: 10px;&quot;&gt;
+  
+  &lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr style=&quot;margin: 0; padding: 0; box-sizing: border-box;&quot;&gt;
+  &lt;td style=&quot;margin: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; padding: 0 15px 0 20px; border: none;&quot;&gt;3&lt;/td&gt;
+  &lt;td style=&quot;margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; border: none;&quot;&gt;Encontrar desenvolvedor front-end&lt;/td&gt;
+  &lt;td style=&quot;margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; text-align: right; padding-right: 10px; border: none;&quot;&gt;
+
+  &lt;/td&gt;
+&lt;/tr&gt;
+</code></pre>
+  </tbody>
+</table></div>
+
+
+
+<hr>
+<div class="notepaper" style="position: relative; margin: 30px auto; padding: 29px 20px 20px 45px; width: 280px; line-height: 30px; color: #6a5f49; text-shadow: 0 1px 1px white; background-color: #f2f6c1; background-image: -o-radial-gradient(center, cover, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0.1) 90%), -o-repeating-linear-gradient(top, transparent 0%, transparent 29px, rgba(239, 207, 173, 0.7) 29px, rgba(239, 207, 173, 0.7) 30px); border: 1px solid #c3baaa; border-color: rgba(195, 186, 170, 0.9); -webkit-box-sizing: border-box; -moz-box-sizing: border-box; box-sizing: border-box; -webkit-box-shadow: inset 0 1px rgba(255, 255, 255, 0.5), inset 0 0 5px #d8e071, 0 0 1px rgba(0, 0, 0, 0.1), 0 2px rgba(0, 0, 0, 0.02); box-shadow: inset 0 1px rgba(255, 255, 255, 0.5), inset 0 0 5px #d8e071, 0 0 1px rgba(0, 0, 0, 0.1), 0 2px rgba(0, 0, 0, 0.02);">
+  <figure class="quote" style="font-family: Georgia, serif; font-size: 14px;">
+    <p class="curly-quotes" cite="https://www.youtube.com/watch?v=qYLrc9hy0t0">
+惟江上之清风，与山间之明月，耳得之而为声，目遇之而成色，取之无禁，用之不竭。是造物者之无尽藏也，而吾与子之所共适。
+    </p>
+    <figcaption class="quote-by" style="display: block; padding-right: 10px; text-align: right; font-size: 13px; font-style: italic; color: #84775c;">— 苏轼</figcaption>
+  </figure>
+</div>
+
 </div>
 	  <!--<o3o key="mizore" api="https://o3o.mizore.site:2333"></o3o>-->
    <!-- 
