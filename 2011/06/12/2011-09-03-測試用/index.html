@@ -112,7 +112,7 @@
     <div class="toc-toggle">
       <i id="toc-b-icon" class="iconfont icon-liebiao-01" onclick="toggleShow()"></i>
     </div>
-    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">Hello, {props.name}</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">1.1.</span> <span class="toc-text">江雪 【柳宗元】</span></a></li><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">1.2.</span> <span class="toc-text">HOVER OVER LINE BREAK</span></a></li></ol></li></ol>
+    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">Hello, {props.name}</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">1.1.</span> <span class="toc-text">江雪 【柳宗元】</span></a></li><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">1.2.</span> <span class="toc-text">HOVER OVER LINE BREAK</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link"><span class="toc-number">1.2.1.</span> <span class="toc-text">Data Table</span></a></li></ol></li></ol></li></ol>
   </div>
   
   <script>
@@ -244,24 +244,26 @@ function HelloCodeTitle(props) &#123;
       <td style="margin: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; padding: 0 15px 0 20px;">1</td>
       <td style="margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd;">Atualizar página da equipe</td>
       <td style="margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; text-align: right; padding-right: 10px;">
-       
-<pre><code>  &lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr style=&quot;margin: 0; padding: 0; box-sizing: border-box;&quot;&gt;
-  &lt;td style=&quot;margin: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; padding: 0 15px 0 20px;&quot;&gt;2&lt;/td&gt;
-  &lt;td style=&quot;margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd;&quot;&gt;Design da nova marca&lt;/td&gt;
-  &lt;td style=&quot;margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; text-align: right; padding-right: 10px;&quot;&gt;
-  
-  &lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr style=&quot;margin: 0; padding: 0; box-sizing: border-box;&quot;&gt;
-  &lt;td style=&quot;margin: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; padding: 0 15px 0 20px; border: none;&quot;&gt;3&lt;/td&gt;
-  &lt;td style=&quot;margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; border: none;&quot;&gt;Encontrar desenvolvedor front-end&lt;/td&gt;
-  &lt;td style=&quot;margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; text-align: right; padding-right: 10px; border: none;&quot;&gt;
-
-  &lt;/td&gt;
-&lt;/tr&gt;
-</code></pre>
+        <i class="material-icons button edit" style="margin: 0; padding: 0; box-sizing: border-box; color: #aaa; cursor: pointer; vertical-align: middle; margin-top: -4px;">edit</i>
+        <i class="material-icons button delete" style="margin: 0; padding: 0; box-sizing: border-box; color: #aaa; cursor: pointer; vertical-align: middle; margin-top: -4px;">delete</i>
+      </td>
+    </tr>
+    <tr style="margin: 0; padding: 0; box-sizing: border-box;">
+      <td style="margin: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; padding: 0 15px 0 20px;">2</td>
+      <td style="margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd;">Design da nova marca</td>
+      <td style="margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; text-align: right; padding-right: 10px;">
+        <i class="material-icons button edit" style="margin: 0; padding: 0; box-sizing: border-box; color: #aaa; cursor: pointer; vertical-align: middle; margin-top: -4px;">edit</i>
+        <i class="material-icons button delete" style="margin: 0; padding: 0; box-sizing: border-box; color: #aaa; cursor: pointer; vertical-align: middle; margin-top: -4px;">delete</i>
+      </td>
+    </tr>
+    <tr style="margin: 0; padding: 0; box-sizing: border-box;">
+      <td style="margin: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; padding: 0 15px 0 20px; border: none;">3</td>
+      <td style="margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; border: none;">Encontrar desenvolvedor front-end</td>
+      <td style="margin: 0; padding: 0; box-sizing: border-box; border-bottom: 1px solid #ddd; text-align: right; padding-right: 10px; border: none;">
+        <i class="material-icons button edit" style="margin: 0; padding: 0; box-sizing: border-box; color: #aaa; cursor: pointer; vertical-align: middle; margin-top: -4px;">edit</i>
+        <i class="material-icons button delete" style="margin: 0; padding: 0; box-sizing: border-box; color: #aaa; cursor: pointer; vertical-align: middle; margin-top: -4px;">delete</i>
+      </td>
+    </tr>
   </tbody>
 </table></div>
 
@@ -276,6 +278,53 @@ function HelloCodeTitle(props) &#123;
     <figcaption class="quote-by" style="display: block; padding-right: 10px; text-align: right; font-size: 13px; font-style: italic; color: #84775c;">— 苏轼</figcaption>
   </figure>
 </div>
+
+
+
+<hr>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <title>Table Style</title>
+    <meta name="viewport" content="initial-scale=1.0; maximum-scale=1.0; width=device-width;">
+</head>
+
+<body style="background-color: #3e94ec; font-family: 'Roboto', helvetica, arial, sans-serif; font-size: 16px; font-weight: 400; text-rendering: optimizeLegibility;">
+<div class="table-title" style="display: block; margin: auto; max-width: 600px; padding: 5px; width: 100%;">
+<h3 style="color: #fafafa; font-size: 30px; font-weight: 400; font-style: normal; font-family: 'Roboto', helvetica, arial, sans-serif; text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.1); text-transform: uppercase;">Data Table</h3>
+</div>
+<table class="table-fill" style="background: white; border-radius: 3px; border-collapse: collapse; height: 320px; margin: auto; max-width: 600px; padding: 5px; width: 100%; box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1); animation: float 5s infinite;">
+<thead>
+<tr style="border-bottom-: 1px solid #C1C3D1; color: #666B85; font-size: 16px; font-weight: normal; text-shadow: 0 1px 1px rgba(256, 256, 256, 0.1); border-top: none; border-bottom: none;">
+<th class="text-left" style="color: #D5DDE5; background: #1b1e24; border-bottom: 4px solid #9ea7af; border-right: 1px solid #343a45; font-size: 23px; font-weight: 100; padding: 24px; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1); vertical-align: middle; border-top-left-radius: 3px; text-align: left;">Month</th>
+<th class="text-left" style="color: #D5DDE5; background: #1b1e24; border-bottom: 4px solid #9ea7af; font-size: 23px; font-weight: 100; padding: 24px; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1); vertical-align: middle; border-top-right-radius: 3px; border-right: none; text-align: left;">Sales</th>
+</tr>
+</thead>
+<tbody class="table-hover">
+<tr style="border-bottom-: 1px solid #C1C3D1; color: #666B85; font-size: 16px; font-weight: normal; text-shadow: 0 1px 1px rgba(256, 256, 256, 0.1); border-top: none;">
+<td class="text-left" style="padding: 20px; vertical-align: middle; font-weight: 300; font-size: 18px; text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.1); border-right: 1px solid #C1C3D1; text-align: left; background: #EBEBEB;">January</td>
+<td class="text-left" style="padding: 20px; vertical-align: middle; font-weight: 300; font-size: 18px; text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.1); border-right: 0px; text-align: left; background: #EBEBEB;">$ 50,000.00</td>
+</tr>
+<tr style="border-top: 1px solid #C1C3D1; border-bottom-: 1px solid #C1C3D1; color: #666B85; font-size: 16px; font-weight: normal; text-shadow: 0 1px 1px rgba(256, 256, 256, 0.1);">
+<td class="text-left" style="background: #FFFFFF; padding: 20px; vertical-align: middle; font-weight: 300; font-size: 18px; text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.1); border-right: 1px solid #C1C3D1; text-align: left;">February</td>
+<td class="text-left" style="background: #FFFFFF; padding: 20px; vertical-align: middle; font-weight: 300; font-size: 18px; text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.1); border-right: 0px; text-align: left;">$ 10,000.00</td>
+</tr>
+<tr style="border-top: 1px solid #C1C3D1; border-bottom-: 1px solid #C1C3D1; color: #666B85; font-size: 16px; font-weight: normal; text-shadow: 0 1px 1px rgba(256, 256, 256, 0.1);">
+<td class="text-left" style="padding: 20px; vertical-align: middle; font-weight: 300; font-size: 18px; text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.1); border-right: 1px solid #C1C3D1; text-align: left; background: #EBEBEB;">March</td>
+<td class="text-left" style="padding: 20px; vertical-align: middle; font-weight: 300; font-size: 18px; text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.1); border-right: 0px; text-align: left; background: #EBEBEB;">$ 85,000.00</td>
+</tr>
+<tr style="border-top: 1px solid #C1C3D1; border-bottom-: 1px solid #C1C3D1; color: #666B85; font-size: 16px; font-weight: normal; text-shadow: 0 1px 1px rgba(256, 256, 256, 0.1);">
+<td class="text-left" style="background: #FFFFFF; padding: 20px; vertical-align: middle; font-weight: 300; font-size: 18px; text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.1); border-right: 1px solid #C1C3D1; text-align: left;">April</td>
+<td class="text-left" style="background: #FFFFFF; padding: 20px; vertical-align: middle; font-weight: 300; font-size: 18px; text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.1); border-right: 0px; text-align: left;">$ 56,000.00</td>
+</tr>
+<tr style="border-top: 1px solid #C1C3D1; border-bottom-: 1px solid #C1C3D1; color: #666B85; font-size: 16px; font-weight: normal; text-shadow: 0 1px 1px rgba(256, 256, 256, 0.1); border-bottom: none;">
+<td class="text-left" style="padding: 20px; vertical-align: middle; font-weight: 300; font-size: 18px; text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.1); border-right: 1px solid #C1C3D1; text-align: left; background: #EBEBEB; border-bottom-left-radius: 3px;">May</td>
+<td class="text-left" style="padding: 20px; vertical-align: middle; font-weight: 300; font-size: 18px; text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.1); border-right: 0px; text-align: left; background: #EBEBEB; border-bottom-right-radius: 3px;">$ 98,000.00</td>
+</tr>
+</tbody>
+</table></div>
+  
+
+  </body></html>
 
 </div>
 	  <!--<o3o key="mizore" api="https://o3o.mizore.site:2333"></o3o>-->
