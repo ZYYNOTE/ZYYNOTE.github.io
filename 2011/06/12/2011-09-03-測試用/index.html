@@ -112,7 +112,7 @@
     <div class="toc-toggle">
       <i id="toc-b-icon" class="iconfont icon-liebiao-01" onclick="toggleShow()"></i>
     </div>
-    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">Hello, {props.name}</span></a></li></ol>
+    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">Hello, {props.name}</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-number">1.1.</span> <span class="toc-text">Welcome</span></a></li></ol></li></ol>
   </div>
   
   <script>
@@ -157,7 +157,11 @@ function HelloCodeTitle(props) &#123;
 
 
 
-
+<hr>
+<div style="border: 1px solid #ddd; padding: 12px; border-radius: 6px;">
+  <h2 style="color: #b84516;">Welcome</h2>
+  <p style="color: #475569; font-size: 14px;">to the CSS Inliner.</p>
+</div>
 
 
 
